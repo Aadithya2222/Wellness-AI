@@ -63,13 +63,6 @@ Hosted on [Vercel](https://obesity-wellness.vercel.app/)
 
 ---
 
-## Team
-
-- **Midhun S** – Machine Learning Engineer ([LinkedIn](https://www.linkedin.com/in/midhun-s-ai-ml/))  
-- **Rohith Prem S** – Web Developer ([LinkedIn](https://www.linkedin.com/in/rohithprem91/))
-
----
-
 ## Useful Links
 
 - **Live Demo**: [WellnessAI Platform](https://obesity-wellness.vercel.app/)
